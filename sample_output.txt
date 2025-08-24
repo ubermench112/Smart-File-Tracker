@@ -1,0 +1,7 @@
+{
+  "file_name": "invoice_231.pdf",
+  "file_size": 23456,
+  "upload_time": "2025-08-06T11:17:42Z",
+  "source_bucket": "smart-source-bucket",
+  "dest_bucket": "smart-destination-bucket"
+}
